@@ -1,9 +1,13 @@
 # aLbu
 
-İnternetsiz çalışan PDF okuma ve işaretleme programı. Burada yalnız Windows için hazır paketler durur.
+İnternetsiz çalışan PDF okuma ve işaretleme programı. Burada yalnız Windows için hazır dosyalar durur.
 
-**Kurmak:** [son sürümün](https://github.com/aLbu-Project/aLbu-surumler/releases/latest) `kurulum` paketini indir, zip'i aç, `Kur.cmd` dosyasına çift tıkla. Kurmadan kullanmak için `tasinabilir` paketini aç, içindeki `aLbu.exe` dosyasını çalıştır. Program imzalı olmadığı için Windows ilk açılışta uyarabilir.
+**Kurmak:** [aLbu-kur.exe](https://github.com/aLbu-Project/aLbu-surumler/releases/latest/download/aLbu-kur.exe) dosyasını indir, çift tıkla.
 
-**Yenilemek:** Gerekmez. aLbu yeni sürümü buradan kendisi alır, sonraki açılışta onunla gelir. Kitapların ve notların hakkında hiçbir şey göndermez.
+**Kurmadan kullanmak:** [aLbu-tasinabilir.exe](https://github.com/aLbu-Project/aLbu-surumler/releases/latest/download/aLbu-tasinabilir.exe) dosyasını indir, çift tıkla; aLbu'yu USB belleğe ya da seçtiğin klasöre koyar.
 
-Kullanılan açık kaynaklı parçalar ve koşulları paketin içindeki `lisanslar.txt` dosyasındadır.
+Program imzalı olmadığı için Windows ilk açılışta uyarabilir: "Ek bilgi", sonra "Yine de çalıştır".
+
+**Yenilemek:** Gerekmez. aLbu yeni sürümü buradan kendisi alır, sonraki açılışta onunla gelir. Kitapların ve notların hakkında hiçbir şey göndermez. Sürüm sayfasındaki `.paket` dosyaları bunun içindir, indirmen gerekmez.
+
+Kullanılan açık kaynaklı parçalar ve koşulları programın klasöründeki `lisanslar.txt` dosyasındadır.
